@@ -10,6 +10,6 @@ in this repository i will update my what things i have learnt in my particular D
 | Folder | Topics |
 |---|---|
 | `quantum/` | Qiskit: circuits, entanglement, Grover, QFT and phase estimation, Shor, noise, VQE, QAOA |
-| `python/` | Python, NumPy, Pandas, Matplotlib, SciPy |
+| `python/` | Python, NumPy, Pandas, Matplotlib, SciPy,Sympy |
 | `DSA/` | Arrays, hashing, trees, graphs, dynamic programming |
 
